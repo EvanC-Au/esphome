@@ -481,6 +481,7 @@ esphome/components/mt6701/* @slimcdk
 esphome/components/mt6701_i2c/* @slimcdk
 esphome/components/mt6701_spi/* @slimcdk
 esphome/components/nau7802/* @cujomalainey
+esphome/components/neokey1x4/* @EvanC-Au
 esphome/components/network/* @esphome/core
 esphome/components/nextion/* @edwardtfn @senexcrenshaw
 esphome/components/nextion/binary_sensor/* @senexcrenshaw

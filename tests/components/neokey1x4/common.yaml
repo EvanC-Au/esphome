@@ -1,0 +1,51 @@
+neokey1x4:
+  - id: neokey1x4_hub
+    i2c_id: i2c_bus
+  - id: neokey1x4_interrupt_hub
+    i2c_id: i2c_bus
+    address: 0x31
+    interrupt_pin: ${interrupt_pin}
+
+binary_sensor:
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_hub
+    channel: 0
+    name: NeoKey Key 1
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_hub
+    channel: 1
+    name: NeoKey Key 2
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_hub
+    channel: 2
+    name: NeoKey Key 3
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_hub
+    channel: 3
+    name: NeoKey Key 4
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_interrupt_hub
+    channel: 0
+    name: NeoKey Interrupt Key
+
+light:
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_hub
+    channel: 0
+    name: NeoKey Light 1
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_hub
+    channel: 1
+    name: NeoKey Light 2
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_hub
+    channel: 2
+    name: NeoKey Light 3
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_hub
+    channel: 3
+    name: NeoKey Light 4
+  - platform: neokey1x4
+    neokey1x4_id: neokey1x4_interrupt_hub
+    channel: 0
+    name: NeoKey Interrupt Light
